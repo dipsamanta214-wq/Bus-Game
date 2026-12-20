@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dipsamanta214_wq.twa",
+      "sha256_cert_fingerprints": [
+        "A9:0A:75:F8:6A:C6:18:63:B1:E2:0F:96:3D:AA:48:4D:A3:BD:B5:1B:7E:C8:8C:F0:13:51:D7:A8:6C:FB:BA:79"
+      ]
+    }
+  }
+]
