@@ -1,5 +1,6 @@
 import { Camera, Moon, Move, RotateCcw, Sun, Sunset, Volume2, VolumeX, X } from 'lucide-react';
 import { CAMERA_VIEWS, SKY_PRESETS, type CameraView, type SkyPreset } from '../game/types';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface SettingsModalProps {
   cameraView: CameraView;
@@ -141,6 +142,7 @@ export function SettingsModal({
             {muted ? <VolumeX className="h-4 w-4 text-rose-300" /> : <Volume2 className="h-4 w-4 text-emerald-300" />}
             <span>{muted ? 'Sound Off' : 'Sound On'}</span>
           </button>
+          <PWAInstallButton compact className="py-2.5" />
           <button
             type="button"
             onClick={onClose}

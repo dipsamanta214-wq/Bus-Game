@@ -1,5 +1,6 @@
 import { Compass, Maximize2, Play, Timer, Users } from 'lucide-react';
 import { PLAY_STYLES, type PlayStyle } from '../game/types';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface TitleOverlayProps {
   playStyle: PlayStyle;
@@ -25,7 +26,8 @@ export function TitleOverlay({
 
   return (
     <div className="pointer-events-none absolute inset-0 z-20 flex flex-col justify-between p-3 sm:p-6">
-      <div className="flex justify-end">
+      <div className="flex justify-end gap-2">
+        <PWAInstallButton />
         <button
           type="button"
           onClick={onFullscreen}

@@ -6,6 +6,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { RotateCw } from 'lucide-react';
 import { GameHud } from './components/GameHud';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { PauseModal } from './components/PauseModal';
 import { SettingsModal } from './components/SettingsModal';
 import { ShopModal } from './components/ShopModal';
@@ -130,6 +131,7 @@ export default function App() {
   return (
     <div className="relative h-[100dvh] w-screen overflow-hidden bg-[#7bb8ed] select-none touch-none">
       <div ref={containerRef} className="absolute inset-0 h-full w-full" />
+      <OfflineIndicator />
 
       {hud.mode === 'title' && (
         <TitleOverlay
